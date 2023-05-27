@@ -1,4 +1,4 @@
-# Directory Structure
+# Directory Structure & Files
 * Main 
     | File | Description | Explaination |
     |:---------:|:-----------|:---------:|
