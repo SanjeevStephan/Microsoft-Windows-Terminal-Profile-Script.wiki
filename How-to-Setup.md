@@ -73,3 +73,40 @@ cd $home\Documents
  pwsh
 ```
 14. If all the things went well you will be greeted by the terminal,similarly like this. [CLick here to see the log](https://github.com/SanjeevStephan/superuser/blob/main/assets/log/welcome_log.txt)
+
+## For Windows 10
+
+1. To Download **git** for terminal [click here](https://git-scm.com/downloads)
+2. Now Copy below url and paste it in browser or Alternatively [Click Here to Download PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3#msi)
+```
+https://aka.ms/PSWindows
+```
+3. Verify The Powershell Installation by checking its version using below command
+```
+$PSVersionTable
+```
+4. To Know the Location of your <b>Terminal Profile, simply execute the below command
+```
+$profile
+```
+for window 100 your profile directory should be the below output
+```
+C:\Users\Stephan\Documents\PowerShell\Microsoft.PowerShell_profile.ps1
+```
+10. Open Terminal & navigate to User's home directory which is (C:\Users\\<username\>\Documents\)
+```
+cd $home\Documents
+ ```
+11. Clone the repository using *git clone*
+ ```
+ git clone https://github.com/SanjeevStephan/superuser.git
+```
+12. Now you will see a folder named SuperUser, renamed it to PowerShell
+```
+mv .\SuperUser PowerShell
+```
+13. Restart the Terminal & start powerShell
+```
+ pwsh
+```
+14. If all the things went well you will be greeted by the terminal,similarly like this. [CLick here to see the log](https://github.com/SanjeevStephan/superuser/blob/main/assets/log/welcome_log.txt)
