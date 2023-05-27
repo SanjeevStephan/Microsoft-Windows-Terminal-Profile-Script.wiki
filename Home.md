@@ -15,7 +15,7 @@
 ## Index
 * [Description](https://github.com/SanjeevStephan/superuser/blob/main/README.md#Description)
 * [Directory Structure](https://github.com/SanjeevStephan/superuser/blob/main/README.md#Directory-Structure)
-* [How to Setup](https://github.com/SanjeevStephan/superuser/blob/main/README.md#How-to-Setup)
+* [How to Setup](https://github.com/SanjeevStephan/superuser/wiki/How-to-Setup)
 * [How this Works](https://github.com/SanjeevStephan/superuser/blob/main/README.md#How-this-Works)
 * [How to Contribute](https://github.com/SanjeevStephan/superuser/blob/main/README.md#How-to-Contribute)
 * [Installing and running New Windows Terminal](https://github.com/SanjeevStephan/superuser/blob/main/README.md#Installing-and-running-New-Windows-Terminal)
