@@ -1,13 +1,19 @@
-By Default PowerShell Executions is restricted for `CurrentUser`.
-Firstly, PowerShell execution policy is required to be one of: Unrestricted, RemoteSigned or ByPass to execute the installer. For example:
+By Default Running PowerShell Script is disabled in Windows & ExecutionsPolicies are undefined or restricted so..,
+Firstly, Check the ExecutionPolicy of the Machine
 ```
 Get-ExecutionPolicy -List
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+Secondly, PowerShell execution policy is required to be one of: Unrestricted, RemoteSigned or ByPass to run the scripts.
+```
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned 
 ```
 or simply bypass the warning using below command
 ```
-Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope CurrentUser
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass 
 ```
+Now You can run unsigned scripts from the terminal.
+
 ## For Windows 11 
 > Installation for the windows 11 can be done from <b>New Microsoft Terminal</b> Itself
 
