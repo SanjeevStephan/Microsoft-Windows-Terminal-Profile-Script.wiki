@@ -51,6 +51,15 @@ https://aka.ms/PSWindows
 ```
 $PSVersionTable
 ```
+9. To Know the Location of your <b>Terminal Profile, simply execute the below command
+```
+$profile
+```
+you should see the below output
+```
+$profile
+C:\Users\Samst\OneDrive\Documents\PowerShell\Microsoft.PowerShell_profile.ps1
+```
 9. Open Terminal & navigate to User's home directory which is (C:\Users\\<username\>\Documents\)
 ```
 cd $home\Documents
