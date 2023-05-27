@@ -57,20 +57,19 @@ $profile
 ```
 you should see the below output
 ```
-$profile
 C:\Users\Samst\OneDrive\Documents\PowerShell\Microsoft.PowerShell_profile.ps1
 ```
-9. Open Terminal & navigate to User's home directory which is (C:\Users\\<username\>\Documents\)
+10. Open Terminal & navigate to User's home directory which is (C:\Users\\<username\>\Documents\)
 ```
 cd $home\Documents
  ```
-9. Clone the repository using *git clone*
+11. Clone the repository using *git clone*
  ```
  git clone https://github.com/SanjeevStephan/superuser.git
 ```
-10. Now you will see a folder named SuperUser, renamed it to PowerShell
-11. Restart the Terminal & start powerShell
+12. Now you will see a folder named SuperUser, renamed it to PowerShell
+13. Restart the Terminal & start powerShell
 ```
  pwsh
 ```
-12. If all the things went well you will be greeted by the terminal,similarly like this. [CLick here to see the log](https://github.com/SanjeevStephan/superuser/blob/main/assets/log/welcome_log.txt)
+14. If all the things went well you will be greeted by the terminal,similarly like this. [CLick here to see the log](https://github.com/SanjeevStephan/superuser/blob/main/assets/log/welcome_log.txt)
