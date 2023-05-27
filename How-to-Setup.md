@@ -1,4 +1,4 @@
-By Default Running PowerShell Script is disabled in Windows & ExecutionsPolicies are undefined or restricted so..,
+By Default Running PowerShell Script is disabled in Windows & ExecutionsPolicies are undefined or restricted so.., <br/>
 Firstly, Check the ExecutionPolicy of the Machine
 ```
 Get-ExecutionPolicy -List
